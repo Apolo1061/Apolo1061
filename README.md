@@ -41,9 +41,9 @@ Las tres P de mi vida
   
 - Soy un Ex desarrolador web (html, css)
   
-- Me gusta ek saber como funcionan las cosas desde el mas bajo nivel al alto
+- Me gusta el saber como funcionan las cosas desde lo mas bajo hasta lo alto
 
-- Me gusta el espacio exterior y los cohetes espaciales ( se agc )
+- Me gusta las cosas relacionadas con la astrologia y los cohetes espaciales ( se agc )
 
 <hr>
 <div align="center">
